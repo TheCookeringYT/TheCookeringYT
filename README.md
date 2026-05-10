@@ -1,5 +1,4 @@
-- 👋 Hi, I’m @TheCookering
-- 👀 I’m interested in learnning HTML
-- 🌱 I’m currently learning HTML!🧊
-- I like making things easier for people
-- I'm not a Youtuber Anymore
+<h1> 👋 Hi, I’m @TheCookering </h1>
+
+<h2>Baseball is the best sport</h2>
+<h2>I am also learning HTML</h2>
