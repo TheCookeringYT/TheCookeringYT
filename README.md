@@ -4,6 +4,7 @@
 <ul>
   <li>EaglercraftNOA - https://eaglernoa.github.io</li>
   <li>IProxy Lightspeed Exploit - https://discord.gg/XhmxdptCm2</li>
+    <li>IProxy Browser - Coming Soon</li>
   <li>Open-Source IP Logger (Legal) - https://github.com/real-guy/ip-logger</li>
   <li>HTML ⇄ Base64 Converter/Decoder - Coming Soon</li>
   <li>Randomahhchat - Not Out Yet</li>
@@ -13,4 +14,4 @@
   <li>Jarvis AI 2.0 - Got Hacked</li>
   <li>Baseball Game - Not Out Yet</li>
 </ul>
-<p>Baseball is the best sport, screw Robert for the 2027 MLB lockout. Jesus is king, changing my life. I don't know what else to say.</p>
+<p>Baseball is the best sport, I don't like this MLB lockout. Jesus is king, changing my life. I have 8 backgrounds in my family. I should have made this look nicer, but I don't care</p>
